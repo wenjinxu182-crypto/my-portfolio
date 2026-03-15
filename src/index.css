@@ -1,0 +1,4 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+    *如果這裡面有其他的 CSS 代碼，請全部刪掉，否則會覆蓋掉 Tailwind 的效果。*
